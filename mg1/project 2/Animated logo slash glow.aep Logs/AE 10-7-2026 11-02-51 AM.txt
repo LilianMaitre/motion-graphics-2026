@@ -1,0 +1,17 @@
+Adobe After Effects v26.5 Windows 64 render log for project “Animated logo slash glow.aep”
+
+Rendering started on 10/7/2026 at 11:02:51 AM
+
+  10/7/2026 11:02:52 AM: Starting composition “porject2-starglowv2”.
+
+  Output To: C:\Users\lilia\Documents\Vanier\Motion graphics\repositories\porject2-starglowv2.mp4    10/7/2026 11:02:55 AM: Finished composition “porject2-starglowv2”.
+
+
+  10/7/2026 11:02:55 AM: Starting composition “porject2-starglowv2”.
+
+  Output To: C:\Users\lilia\Documents\Vanier\Motion graphics\repositories\porject2-logo-animation.mp4    10/7/2026 11:02:57 AM: Finished composition “porject2-starglowv2”.
+
+
+  Total Time Elapsed: 6 Seconds
+Log closed on 10/7/2026 at 11:02:57 AM
+
